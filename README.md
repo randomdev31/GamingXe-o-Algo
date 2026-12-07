@@ -1,8 +1,12 @@
-# WhateverXe
+# Uhmm GamingXe o algo
+
+<img src="idk.jpg">
 
 [日本語](README_ja.md)
 
 WhateverXe is a Lilu plugin, derived from WhateverGreen, that adapts Apple graphics drivers for selected Intel Xe-LP integrated GPUs.
+GamingXe adds some QoL to WhateverXe.
+
 Use the latest releases of [WhateverXe](https://github.com/b00t0x/WhateverXe/releases) and [WhateverXe Graphics](https://github.com/b00t0x/WhateverXe-Graphics/releases) together. See [CHANGELOG](CHANGELOG.md) for release notes.
 
 ## Compatibility
